@@ -121,7 +121,9 @@
     color: rgba(255,255,255,.7); font-size: 26px; cursor: pointer; }
   .onb-close:focus-visible { outline: 2px solid #e8c98a; }
   @media (min-width: 700px) { .onb-card { padding: 44px 44px 30px; } .onb h2 { font-size: 48px; } }
-  .tabs { display: flex; gap: 8px; margin-top: 14px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .tab-tg { border-color: rgba(232,201,138,.7); color: #e8c98a; }
+  .tab-tg:hover { background: rgba(232,201,138,.15); }
   .tab { font: inherit; font-size: 15px; padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.08); color: #fff; cursor: pointer; text-decoration: none; }
   .tab[aria-current="page"] { background: #fff; color: #1b2420; border-color: #fff; }
   .dict { padding: 16px 14px; }
@@ -228,6 +230,7 @@
     <nav class="tabs" aria-label="Разделы" data-t-label="sections">
       <a class="tab" href="#" id="tab-main" aria-current="page" data-t="tabMain">Грехи</a>
       <a class="tab" href="#slovar" id="tab-dict" data-t="tabDict">Описание</a>
+      <a class="tab tab-tg" href="https://t.me/otvetxest" target="_blank" rel="noopener" id="tab-tg"><span data-t="tabTg">Канал «Ответ есть»</span> ↗︎</a>
     </nav>
   </header>
 
@@ -265,7 +268,7 @@
   var T = {
     ru: { title: 'Что Библия говорит о грехе', sub: 'Стихи Ветхого и Нового Завета. Синодальный перевод.',
       desc: 'Список грехов и стихи Библии о каждом из них. Синодальный перевод.',
-      tabMain: 'Грехи', tabDict: 'Описание', sections: 'Разделы', ph: 'Найти грех, например «ложь»',
+      tabMain: 'Грехи', tabDict: 'Описание', tabTg: 'Канал «Ответ есть»', sections: 'Разделы', ph: 'Найти грех, например «ложь»',
       searchLabel: 'Поиск греха', clear: 'Очистить поиск', cats: 'Категории', all: 'Все', loading: 'Загрузка…',
       error: 'Не удалось загрузить данные. Обновите страницу.', empty: 'Ничего не нашлось. Попробуйте другое слово.',
       meaning: 'Что это значит', example: 'Пример из жизни', help: 'Что значит «%»', verses: 'Стихи',
@@ -283,7 +286,7 @@
       ] },
     sk: { title: 'Čo hovorí Biblia o hriechu', sub: 'Verše zo Starej a Novej zmluvy. Roháčkov preklad.',
       desc: 'Zoznam hriechov a biblické verše o každom z nich. Roháčkov preklad.',
-      tabMain: 'Hriechy', tabDict: 'Popis', sections: 'Sekcie', ph: 'Nájdi hriech, napríklad „lož“',
+      tabMain: 'Hriechy', tabDict: 'Popis', tabTg: 'Kanál „Ответ есть“', sections: 'Sekcie', ph: 'Nájdi hriech, napríklad „lož“',
       searchLabel: 'Hľadať hriech', clear: 'Vymazať hľadanie', cats: 'Kategórie', all: 'Všetky', loading: 'Načítava sa…',
       error: 'Údaje sa nepodarilo načítať. Obnovte stránku.', empty: 'Nič sa nenašlo. Skúste iné slovo.',
       meaning: 'Čo to znamená', example: 'Príklad zo života', help: 'Čo znamená „%“', verses: 'Verše',
